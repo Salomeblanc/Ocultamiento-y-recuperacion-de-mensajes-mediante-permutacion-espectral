@@ -3,7 +3,7 @@
 Proyecto de **Análisis de Señales** · Universidad Militar Nueva Granada (UMNG) · RA 6.1
 
 **Integrantes:**
-- Laura Valentina Patino Olarte
+- Laura Valentina Patiño Olarte
 - Salome Bohorquez Blanco
 - Nicol Juliana Rodriguez Caicedo
 
