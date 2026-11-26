@@ -26,16 +26,6 @@ Ocultar cinco mensajes de audio (**Secret**) reorganizando sus coeficientes comp
     └── metricas.csv                  # tabla de resultados
 ```
 
-##  Cómo ejecutar
-
-Los notebooks usan rutas relativas, por lo que deben ejecutarse **desde la carpeta `resultados/`**.
-
-1. Abrir `Imitation_Metricas.ipynb` y ejecutar la **Parte I (Imitation)**. Genera `encoded/encoded_i.wav` y `keys/FFT_key_i.csv` para los cinco secretos.
-2. El código Reverse de la profesora lee `encoded.wav` y `FFT_key.csv` con nombres fijos. Para cada secreto *i* (1 a 5): copiar `encoded/encoded_i.wav` como `encoded.wav` y `keys/FFT_key_i.csv` como `FFT_key.csv`, ejecutar `Reverse_FFT_GitHub.ipynb` y guardar la salida `recovered.wav` como `recovered/recovered_i.wav`.
-3. Volver a `Imitation_Metricas.ipynb` y ejecutar la **Parte III (Métricas)**, que compara `audios/secret{i}.wav` con `recovered/recovered_{i}.wav` y escribe `metricas.csv`.
-
-Dependencias: `numpy`, `scipy`, `matplotlib`, `pandas` (y `tabulate` para imprimir la tabla).
-
 ##  Método (Imitation)
 
 Todos los audios están a 44 100 Hz, son mono y tienen 383 184 muestras (8,69 s). Para cada Secret:
